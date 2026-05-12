@@ -1,0 +1,381 @@
+/* =========================
+   LAPTOP
+========================= */
+@media screen and (max-width: 1024px) {
+
+    .home-title {
+        font-size: 90px;
+        line-height: 85px;
+    }
+
+    .home-content {
+        gap: 40px;
+        padding: 20px;
+    }
+
+    .home-center img {
+        width: 320px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =========================
+   TABLET
+========================= */
+@media screen and (max-width: 768px) {
+
+    /* HEADER */
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #frame {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    /* HOME SECTION */
+    .home {
+        padding: 30px 15px;
+    }
+
+    .home-title {
+        font-size: 65px;
+        line-height: 70px;
+    }
+
+    .home-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .home-left {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .home-left p {
+        padding-top: 20px;
+        line-height: 28px;
+    }
+
+    .home-center img {
+        width: 280px;
+    }
+
+    .home-right {
+        width: 100%;
+        align-items: center;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+@media screen and (max-width: 480px) {
+
+    /* HEADER */
+    .header {
+        padding: 15px 10px;
+    }
+
+    #tooth {
+        width: 60px;
+        height: 55px;
+    }
+
+    #SmileCraft {
+        font-size: 24px;
+        line-height: 28px;
+    }
+
+    #dentures {
+        font-size: 14px;
+    }
+
+    #frame {
+        gap: 10px;
+    }
+
+    #frame a {
+        font-size: 14px;
+    }
+
+    .buttons {
+        gap: 10px;
+    }
+
+    #book {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    #contact {
+        width: 45px;
+        height: 45px;
+        font-size: 15px;
+    }
+
+    /* HOME */
+    .home-title {
+        font-size: 42px;
+        line-height: 50px;
+    }
+
+    .home-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .home-left p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .btn-primary {
+        width: 100%;
+    }
+
+    .home-center img {
+        width: 220px;
+    }
+
+    .home-right {
+        width: 100%;
+        align-items: center;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .services-grid button {
+        width: 100%;
+    }
+
+    .more-link {
+        text-align: center;
+    }
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgba(232, 243, 251, 1);
+}
+.header {
+    background-color: rgba(232, 243, 251, 1);
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logoSection {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#tooth {
+    width: 81px;
+    height: 71px;
+}
+
+#SmileCraft {
+    color: rgba(19, 60, 117, 1);
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 40px;
+}
+
+#dentures {
+    color: rgba(19, 60, 117, 1);
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+#frame {
+    display: flex;
+    gap: 30px;
+}
+
+#frame a {
+    text-decoration: none;
+    color: rgba(19, 60, 117, 1);
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+#frame a:hover {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+#book {
+    background-color: rgba(19, 60, 117, 1);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+#book:hover {
+    transform: scale(1.1);
+}
+
+#contact {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: none;
+    background-color: white;
+    color: rgba(19, 60, 117, 1);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+#contact:hover {
+    transform: scale(1.1);
+}
+
+.home {
+    text-align: center;
+    
+}
+
+.home-title {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 1158;
+    height: 200;
+    opacity: 1;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 75px;
+    line-height: 100px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgba(19, 60, 117, 1);
+}
+
+.home-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.home-left {
+    flex: 1;
+    text-align: left;
+    max-width: 330px;
+}
+
+.home-left p {
+    padding-top: 20px;
+    color: #133C75;
+font-weight: 400;
+font-style: Regular;
+font-size: 15px;
+line-height: 32px;
+letter-spacing: 0%;
+}
+
+.btn-primary {
+    background-color: #133C75;
+    color: white;
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.btn-primary:hover{
+    transform: scale(1.05);
+}
+
+.home-center img {
+    width: 320px;
+    height: auto;
+}
+.home-center img:hover {
+    transform: scale(1.05);
+}
+
+.home-right {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3 , 1fr);
+    gap: 10px;
+}
+
+.services-grid button {
+    background: white;
+    width: 110px;
+    border: 1px solid #E0E0E0;
+    padding: 10px 15px;
+    border-radius: 20px;
+    color: #133C75;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.services-grid button:hover{
+    transform: scale(1.05);
+}
+
+.more-link {
+    margin-top: 15px;
+    color: #133C75;
+    text-decoration: none;
+    font-weight: bold;
+}
+.more-link:hover {
+    transform: scale(1.05);
+}
