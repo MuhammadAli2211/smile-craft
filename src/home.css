@@ -28,22 +28,6 @@
 ========================= */
 @media screen and (max-width: 768px) {
 
-    /* HEADER */
-    .header {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    #frame {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-
-    .buttons {
-        justify-content: center;
-    }
-
     /* HOME SECTION */
     .home {
         padding: 30px 15px;

@@ -1,0 +1,16 @@
+
+    /* HEADER */
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #frame {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
