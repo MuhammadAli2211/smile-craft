@@ -1,0 +1,132 @@
+.choose-section {
+    width: 100%;
+    min-height: 35vh;
+    padding: 60px 8%;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+.choose-left {
+    flex: 1;
+}
+
+.choose-left h3 {
+    color: #1d4b8f;
+    font-size: 16px;
+    font-family: sans-serif;
+    margin-bottom: 10px;
+}
+
+.choose-left h1 {
+    font-size: 42px;
+    font-family: sans-serif;
+    line-height: 52px;
+    color: #1d1d1d;
+    margin-bottom: 15px;
+}
+
+.choose-left p {
+    max-width: 600px;
+    color: #555;
+    font-size: 15px;
+    line-height: 26px;
+    margin-bottom: 25px;
+}
+
+.big-tooth {
+    width: 100%;
+    max-width: 320px;
+    margin-top: 20px;
+}
+.choose-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.choose-card {
+    background: #eaf3fb;
+    padding: 22px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.choose-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-top {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.card-top img {
+    width: 50px;
+    background: #1d4b8f;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.card-top h2 {
+    font-size: 24px;
+    font-family: sans-serif;
+    color: #222;
+}
+
+.card-top span {
+    color: #1d4b8f;
+}
+
+.choose-card p {
+    color: #555;
+    font-family: sans-serif;
+    font-size: 15px;
+    line-height: 24px;
+}
+@media screen and (max-width: 1024px) {
+
+    .choose-section {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        padding: 50px 5%;
+    }
+
+    .big-tooth {
+        width: 220px;
+        margin-left: 0;
+    }
+
+    .choose-right {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .choose-section {
+        padding: 40px 20px;
+    }
+
+    .choose-left h1 {
+        font-size: 28px;
+        line-height: 38px;
+    }
+
+    .choose-card {
+        text-align: left;
+    }
+
+    .card-top h2 {
+        font-size: 18px;
+    }
+
+    .big-tooth {
+        width: 160px;
+    }
+}

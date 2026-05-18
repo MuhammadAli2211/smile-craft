@@ -6,7 +6,8 @@ import './service.css';
 
 function Service() {
     return (
-        <div className="service">
+        <section id="service" className="service">
+            <div className="service">
 
             <h2>Our Services</h2>
 
@@ -85,6 +86,7 @@ function Service() {
             </div>
 
         </div>
+        </section>
     )
 }
 

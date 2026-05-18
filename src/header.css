@@ -1,16 +1,77 @@
+html {
+  scroll-behavior: smooth;
+}
 
-    /* HEADER */
-    .header {
-        flex-direction: column;
-        gap: 20px;
-    }
+section {
+  scroll-margin-top: 100px;
+}
 
-    #frame {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  box-sizing: border-box;
+}
 
-    .buttons {
-        justify-content: center;
-    }
+#frame {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+#frame a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.buttons-header {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+@media (max-width: 768px) {
+
+  .header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 10px 15px;
+
+    min-height: auto;
+  }
+
+  .logoSection {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #frame {
+    width: 100%;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  #frame a {
+    font-size: 13px;
+  }
+
+  .buttons-header {
+    gap: 10px;
+  }
+
+}

@@ -5,9 +5,9 @@ import './home.css'
 
 function Home() {
   return (
-    <>
+    <>  
   
-      <section className="home">
+      <section id='home' className="home">
         <h1 className="home-title">SmileCraft Dentures <br /> and Implants</h1>
         <div className="home-content">
           <div className="home-left">
@@ -18,7 +18,6 @@ function Home() {
               <br />techniques. Our care and compassion means we
               <br /> provide excellent service for our patients.
             </p>
-            <button className="btn-primary">Book An Appointment</button>
           </div>
 
           <div className="home-center">

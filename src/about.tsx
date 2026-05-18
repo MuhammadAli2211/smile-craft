@@ -4,7 +4,7 @@ import "./about.css";
 
 function About() {
     return (
-        <section className="about-section">
+        <section id="about-section" className="about-section">
 
             <div className="about-card">
 
